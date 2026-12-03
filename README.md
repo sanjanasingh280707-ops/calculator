@@ -172,10 +172,10 @@ h1 {
 
 ## OUTPUT
 ![alt text](<Screenshot (21).png>)
-
+![alt text](<Screenshot (23).png>)
+![alt text](<Screenshot (24).png>)
 
 ## RESULT
-
 Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
 
 ## RESULT
